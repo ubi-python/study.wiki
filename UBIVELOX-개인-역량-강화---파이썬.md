@@ -12,6 +12,10 @@
 * 이상곤
 * 이재훈
 
+## 참고자료
+
+[https://resources.jetbrains.com/assets/products/pycharm/PyCharm_ReferenceCard.pdf]
+
 ### 스터디 히스토리
 
 
