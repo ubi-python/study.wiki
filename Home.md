@@ -7,3 +7,19 @@ Welcome to the study wiki!
 [빠르게 활용하는 파이썬 3.2 프로그래밍](빠르게 활용하는 파이썬 3.2 프로그래밍)
 
 파이썬 실습
+
+### 참여 인원
+
+* 전재식
+* 황훈
+* 최은실
+* 최종권
+* 오동선
+* 김동우
+* 권병수
+* 이상곤
+* 이재훈
+
+## 참고자료
+
+[https://resources.jetbrains.com/assets/products/pycharm/PyCharm_ReferenceCard.pdf]
