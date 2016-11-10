@@ -1,6 +1,6 @@
 Welcome to the study wiki!
 
-* [UBIVELOX 개인 역량 강화 파이썬 시즌2](Home/Python Season2)
+* [UBIVELOX 개인 역량 강화 파이썬 시즌2](Python Season2)
 
  * 2016년 11월 08일 ~
 
