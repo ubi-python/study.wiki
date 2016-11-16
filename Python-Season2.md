@@ -1,5 +1,7 @@
 매일 11시부터 30분간 진행하며 동영상 강좌 시청과 문제 풀기를 격일로 진행합니다.
 
+**[역량강화 출석부](https://docs.google.com/spreadsheets/d/1n7nIp3Zcp6t-YQev91yXktbLCBNpjm9eb52delVLi60/edit?usp=sharing)**
+
 ### 참여 인원
 * 권병수
 * 김동우
@@ -9,8 +11,6 @@
 * 최종권
 * 최은실
 * 황훈
-
-[역량강화 출석부](https://docs.google.com/spreadsheets/d/1n7nIp3Zcp6t-YQev91yXktbLCBNpjm9eb52delVLi60/edit?usp=sharing)
 
 ## [프로젝트 오일러](http://euler.synap.co.kr/)
 ### [원본 사이트 - Project Euler](https://projecteuler.net/)
