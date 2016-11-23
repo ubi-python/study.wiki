@@ -3,6 +3,7 @@ Welcome to the study wiki!
 * [UBIVELOX 개인 역량 강화 파이썬 시즌2](Python Season2)
 
  * 2016년 11월 08일 ~
+ * [DjangoGirls 2016 튜토리얼 실습 동영상 시청](DjangoGirls 2016 튜토리얼 실습 동영상 시청)
 
 * UBIVELOX 개인 역량 강화 파이썬
 
