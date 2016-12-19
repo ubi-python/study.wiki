@@ -22,3 +22,4 @@
 * [기초 PYTHON 프로그래밍](http://www.edwith.org/sogang_python)
 * [한양대 창조형 모바일 SW 사업단 강좌](http://tvcast.naver.com/search/clip?query=%ED%95%9C%EC%96%91%EB%8C%80%20%EC%B0%BD%EC%A1%B0%ED%98%95&sort=rel&page=1)
 * [모두를 위한 딥러닝 강좌 시즌 1](https://www.youtube.com/playlist?list=PLlMkM4tgfjnLSOjrEJN31gZATbcj_MpUm)
+* [Django - 라이브 코딩쇼 #1 - 천천히 40분 만에 심플 사진 블로그 만들기](https://www.youtube.com/watch?v=E4NKNRjrBqc)
